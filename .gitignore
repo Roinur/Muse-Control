@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.local
+*.log
+*.pass
+.wrangler/
+wrangler.toml
+node_modules/
+.DS_Store
+Thumbs.db

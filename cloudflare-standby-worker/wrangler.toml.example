@@ -1,0 +1,19 @@
+# Copy to wrangler.toml and set your own domain/zone before deploying:
+#   npx wrangler deploy
+
+name = "muse-phone-standby"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+[vars]
+TAB_TITLE = "Phone Remote"
+# Optional: link back to your personal homepage on the standby screen
+# HOME_URL = "https://example.com/"
+# HOME_LABEL = "Home"
+# Optional: share the theme cookie across sibling subdomains (e.g. ".example.com")
+# THEME_COOKIE_DOMAIN = ".example.com"
+
+[[routes]]
+pattern = "phone.example.com/*"
+zone_name = "example.com"
